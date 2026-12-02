@@ -3870,6 +3870,7 @@
           "cache_read_input_token_cost": 8.929e-09,
           "supports_function_calling": true,
           "supports_vision": false,
+          "unsupported_params": ["parallel_tool_calls", "temperature"],
           "status": "active"
         },
         {
@@ -3885,6 +3886,7 @@
           "cache_read_input_token_cost": 1.161e-08,
           "supports_function_calling": true,
           "supports_vision": false,
+          "unsupported_params": ["parallel_tool_calls", "temperature"],
           "status": "active"
         },
         {
@@ -3900,6 +3902,7 @@
           "cache_read_input_token_cost": 1.786e-09,
           "supports_function_calling": true,
           "supports_vision": false,
+          "unsupported_params": ["parallel_tool_calls", "temperature"],
           "status": "active"
         },
         {
@@ -3914,6 +3917,7 @@
           "cache_read_input_token_cost": 2.232e-07,
           "supports_function_calling": true,
           "supports_vision": false,
+          "unsupported_params": ["parallel_tool_calls"],
           "status": "active"
         },
         {
@@ -3928,6 +3932,7 @@
           "cache_read_input_token_cost": 2.911e-07,
           "supports_function_calling": true,
           "supports_vision": false,
+          "unsupported_params": ["parallel_tool_calls"],
           "status": "active"
         },
         {
@@ -3943,6 +3948,7 @@
           "cache_read_input_token_cost": 2.232e-07,
           "supports_function_calling": true,
           "supports_vision": false,
+          "unsupported_params": ["parallel_tool_calls"],
           "status": "active"
         },
         {
@@ -3957,6 +3963,7 @@
           "cache_read_input_token_cost": 2.911e-07,
           "supports_function_calling": true,
           "supports_vision": false,
+          "unsupported_params": ["parallel_tool_calls"],
           "status": "active"
         },
         {
@@ -3972,6 +3979,7 @@
           "cache_read_input_token_cost": 4.464e-08,
           "supports_function_calling": true,
           "supports_vision": false,
+          "unsupported_params": ["parallel_tool_calls"],
           "status": "active"
         },
         {
@@ -3986,6 +3994,7 @@
           "cache_read_input_token_cost": 5.893e-08,
           "supports_function_calling": true,
           "supports_vision": false,
+          "unsupported_params": ["parallel_tool_calls"],
           "status": "active"
         }
       ]
