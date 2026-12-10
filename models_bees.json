@@ -36,7 +36,15 @@
           "output_cost_per_token": 6e-07,
           "supports_function_calling": false,
           "supports_vision": false,
-          "status": "inactive"
+          "status": "inactive",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-10",
+            "note": "Legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "Llama3 70B Instruct",
@@ -49,7 +57,15 @@
           "output_cost_per_token": 3.5e-06,
           "supports_function_calling": false,
           "supports_vision": false,
-          "status": "inactive"
+          "status": "inactive",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-10",
+            "note": "Legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "Llama3 1-8B Instruct",
@@ -62,7 +78,15 @@
           "output_cost_per_token": 2.2e-07,
           "supports_function_calling": true,
           "supports_vision": false,
-          "status": "inactive"
+          "status": "inactive",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-10",
+            "note": "Legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "Llama3 1-70B Instruct",
@@ -75,7 +99,15 @@
           "output_cost_per_token": 7.2e-07,
           "supports_function_calling": true,
           "supports_vision": false,
-          "status": "inactive"
+          "status": "inactive",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-10",
+            "note": "Legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "Llama3 2-1B Instruct",
@@ -153,7 +185,15 @@
           "output_cost_per_token": 6e-7,
           "supports_function_calling": true,
           "supports_vision": false,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-10",
+            "note": "Legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "Qwen3 Next 80B A3B",
@@ -192,7 +232,15 @@
           "output_cost_per_token": 2.3e-7,
           "supports_function_calling": true,
           "supports_vision": false,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-10",
+            "note": "Legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "NVIDIA Nemotron Nano 2 VL",
@@ -205,7 +253,15 @@
           "output_cost_per_token": 6e-7,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-10",
+            "note": "Legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "Nemotron Nano 3 30B",
@@ -261,7 +317,14 @@
           "cache_read_input_token_cost": 1.5e-07,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "redirected",
+            "redirects_to": "gemini-3.6-flash",
+            "source_url": "https://aistudio.google.com/docs/deprecations",
+            "checked_at": "2026-12-10",
+            "note": "Saiu do AI Studio; as chamadas vão para o gemini-3.6-flash."
+          }
         },
         {
           "displayName": "Gemini 3.6 Flash",
@@ -289,7 +352,14 @@
           "cache_read_input_token_cost": 7.5e-08,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "redirected",
+            "redirects_to": "gemini-3.8-flash",
+            "source_url": "https://aistudio.google.com/docs/deprecations",
+            "checked_at": "2026-12-10",
+            "note": "Saiu do AI Studio; as chamadas vão para o gemini-3.8-flash."
+          }
         },
         {
           "displayName": "Gemini 3.8 Flash",
