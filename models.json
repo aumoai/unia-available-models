@@ -48,7 +48,15 @@
           "cache_read_input_token_cost": 1.25e-06,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "deprecated",
+            "shutdown_date": "2027-01-14",
+            "announced_at": "2026-10-14",
+            "replacement": "gpt-6-luna",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT-4o (2024-05-13)",
@@ -61,7 +69,15 @@
           "output_cost_per_token": 1.5e-05,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "inactive",
+          "lifecycle": {
+            "state": "shutdown",
+            "shutdown_date": "2026-10-23",
+            "announced_at": "2026-04-22",
+            "replacement": "gpt-5.6-sol",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT-4o mini",
@@ -76,7 +92,15 @@
           "cache_read_input_token_cost": 7.5e-08,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "deprecated",
+            "shutdown_date": "2027-01-14",
+            "announced_at": "2026-10-14",
+            "replacement": "gpt-6-luna",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT-4 Turbo",
@@ -90,7 +114,15 @@
           "output_cost_per_token": 3e-05,
           "supports_function_calling": true,
           "supports_vision": false,
-          "status": "active"
+          "status": "inactive",
+          "lifecycle": {
+            "state": "shutdown",
+            "shutdown_date": "2026-10-23",
+            "announced_at": "2026-04-22",
+            "replacement": "gpt-5.6-sol",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT-4 Turbo Preview",
@@ -119,7 +151,15 @@
           "output_cost_per_token": 6e-05,
           "supports_function_calling": true,
           "supports_vision": false,
-          "status": "active"
+          "status": "inactive",
+          "lifecycle": {
+            "state": "shutdown",
+            "shutdown_date": "2026-10-23",
+            "announced_at": "2026-04-22",
+            "replacement": "gpt-5.6-sol",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT-4 32k",
@@ -162,7 +202,15 @@
           "output_cost_per_token": 1.5e-06,
           "supports_function_calling": true,
           "supports_vision": false,
-          "status": "active"
+          "status": "inactive",
+          "lifecycle": {
+            "state": "shutdown",
+            "shutdown_date": "2026-10-23",
+            "announced_at": "2026-04-22",
+            "replacement": "gpt-5.6-terra",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT-3.5 Turbo (1106)",
@@ -175,7 +223,15 @@
           "output_cost_per_token": 2e-06,
           "supports_function_calling": true,
           "supports_vision": false,
-          "status": "active"
+          "status": "inactive",
+          "lifecycle": {
+            "state": "shutdown",
+            "shutdown_date": "2026-09-28",
+            "announced_at": "2025-09-26",
+            "replacement": "gpt-5.6-terra",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT-3.5 Turbo 16k",
@@ -272,7 +328,15 @@
           "cache_read_input_token_cost": 5e-07,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "deprecated",
+            "shutdown_date": "2027-01-14",
+            "announced_at": "2026-10-14",
+            "replacement": "gpt-6-luna",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT 4.1 Mini",
@@ -287,7 +351,15 @@
           "cache_read_input_token_cost": 1e-07,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "deprecated",
+            "shutdown_date": "2027-01-14",
+            "announced_at": "2026-10-14",
+            "replacement": "gpt-6-luna",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT 4.1 Nano",
@@ -316,7 +388,15 @@
           "cache_read_input_token_cost": 1.25e-07,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "deprecated",
+            "shutdown_date": "2026-12-11",
+            "announced_at": "2026-06-11",
+            "replacement": "gpt-6.2-sol",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT 5 Mini",
@@ -331,7 +411,15 @@
           "cache_read_input_token_cost": 2.5e-08,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "deprecated",
+            "shutdown_date": "2026-12-11",
+            "announced_at": "2026-06-11",
+            "replacement": "gpt-6.1-terra",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT 5 Nano",
@@ -346,7 +434,15 @@
           "cache_read_input_token_cost": 5e-09,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "deprecated",
+            "shutdown_date": "2026-12-11",
+            "announced_at": "2026-06-11",
+            "replacement": "gpt-6-luna",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT 5.2",
@@ -403,7 +499,15 @@
           "cache_read_input_token_cost": 2e-08,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "deprecated",
+            "shutdown_date": "2027-04-01",
+            "announced_at": "2026-10-01",
+            "replacement": "gpt-6-luna",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT 5.4 Pro",
@@ -633,7 +737,15 @@
           "output_cost_per_token": 2e-07,
           "supports_function_calling": false,
           "supports_vision": false,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-10",
+            "note": "Legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "Mixtral 8x7B Instruct",
@@ -646,7 +758,15 @@
           "output_cost_per_token": 7e-07,
           "supports_function_calling": false,
           "supports_vision": false,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-10",
+            "note": "Legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "Mistral Large",
@@ -766,7 +886,15 @@
           "cache_creation_input_token_cost": 6.25e-06,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-05-23",
+            "announced_at": "2026-11-23",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-10",
+            "note": "Legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data. Acesso estendido, com preço maior, a partir de 23/02/2027."
+          }
         },
         {
           "displayName": "Claude Haiku 4.5",
@@ -796,7 +924,15 @@
           "cache_creation_input_token_cost": 3.75e-06,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-04-08",
+            "announced_at": "2026-10-08",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-10",
+            "note": "Legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data. Acesso estendido, com preço maior, a partir de 08/01/2027."
+          }
         },
         {
           "displayName": "Claude Sonnet 4",
@@ -811,7 +947,14 @@
           "cache_creation_input_token_cost": 3.75e-06,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "inactive",
+          "lifecycle": {
+            "state": "shutdown",
+            "shutdown_date": "2026-10-14",
+            "announced_at": "2026-04-14",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "Claude Sonnet 5",
@@ -974,7 +1117,15 @@
           "output_cost_per_token": 6e-07,
           "supports_function_calling": false,
           "supports_vision": false,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-10",
+            "note": "Legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "Llama3 70B Instruct",
@@ -987,7 +1138,15 @@
           "output_cost_per_token": 3.5e-06,
           "supports_function_calling": false,
           "supports_vision": false,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-10",
+            "note": "Legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "Llama3 1-8B Instruct",
@@ -1000,7 +1159,15 @@
           "output_cost_per_token": 2.2e-07,
           "supports_function_calling": true,
           "supports_vision": false,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-10",
+            "note": "Legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "Llama3 1-70B Instruct",
@@ -1013,7 +1180,15 @@
           "output_cost_per_token": 7.2e-07,
           "supports_function_calling": true,
           "supports_vision": false,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-10",
+            "note": "Legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "Llama3 2-1B Instruct",
@@ -1143,7 +1318,15 @@
           "output_cost_per_token": 6e-07,
           "supports_function_calling": true,
           "supports_vision": false,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-10",
+            "note": "Legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "Qwen3 Next 80B A3B",
@@ -1182,7 +1365,15 @@
           "output_cost_per_token": 2.3e-07,
           "supports_function_calling": false,
           "supports_vision": false,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-10",
+            "note": "Legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "NVIDIA Nemotron Nano 2 VL",
@@ -1195,7 +1386,15 @@
           "output_cost_per_token": 6e-07,
           "supports_function_calling": false,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-10",
+            "note": "Legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "Nemotron Nano 3 30B",
@@ -2354,7 +2553,14 @@
           "cache_read_input_token_cost": 1.5e-07,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "redirected",
+            "redirects_to": "gemini-3.6-flash",
+            "source_url": "https://aistudio.google.com/docs/deprecations",
+            "checked_at": "2026-12-10",
+            "note": "Saiu do AI Studio; as chamadas vão para o gemini-3.6-flash."
+          }
         },
         {
           "displayName": "Gemini 3.6 Flash",
@@ -2382,7 +2588,14 @@
           "cache_read_input_token_cost": 7.5e-08,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "redirected",
+            "redirects_to": "gemini-3.8-flash",
+            "source_url": "https://aistudio.google.com/docs/deprecations",
+            "checked_at": "2026-12-10",
+            "note": "Saiu do AI Studio; as chamadas vão para o gemini-3.8-flash."
+          }
         },
         {
           "displayName": "Gemini 3.8 Flash",
@@ -2424,7 +2637,15 @@
           "cache_read_input_token_cost": 1e-07,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "deprecated",
+            "shutdown_date": "2026-12-15",
+            "replacement": "gemini-4-carbon",
+            "source_url": "https://aistudio.google.com/docs/deprecations",
+            "checked_at": "2026-12-10",
+            "note": "A partir de 15/12/2026 as chamadas vão para o gemini-4-carbon, com o preço dele."
+          }
         },
         {
           "displayName": "Gemini 4 Neon",
@@ -3059,7 +3280,6 @@
           "submodels": [
             "aumo/gpt-4o",
             "aumo/gpt-4o-2024-08-06",
-            "aumo/gpt-4o-2024-05-13",
             "aumo/gpt-4o-2024-11-20"
           ],
           "max_input_tokens": 128000,
@@ -3069,7 +3289,37 @@
           "cache_read_input_token_cost": 1.25e-06,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "deprecated",
+            "shutdown_date": "2027-01-14",
+            "announced_at": "2026-10-14",
+            "replacement": "gpt-6-luna",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
+        },
+        {
+          "displayName": "GPT-4o (2024-05-13)",
+          "submodels": [
+            "aumo/gpt-4o-2024-05-13"
+          ],
+          "max_input_tokens": 128000,
+          "max_output_tokens": 16384,
+          "input_cost_per_token": 2.5e-06,
+          "output_cost_per_token": 1e-05,
+          "cache_read_input_token_cost": 1.25e-06,
+          "supports_function_calling": true,
+          "supports_vision": true,
+          "status": "inactive",
+          "lifecycle": {
+            "state": "shutdown",
+            "shutdown_date": "2026-10-23",
+            "announced_at": "2026-04-22",
+            "replacement": "gpt-5.6-sol",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT-4o mini",
@@ -3084,7 +3334,15 @@
           "cache_read_input_token_cost": 7.5e-08,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "deprecated",
+            "shutdown_date": "2027-01-14",
+            "announced_at": "2026-10-14",
+            "replacement": "gpt-6-luna",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT-4 Turbo",
@@ -3098,7 +3356,15 @@
           "output_cost_per_token": 3e-05,
           "supports_function_calling": true,
           "supports_vision": false,
-          "status": "active"
+          "status": "inactive",
+          "lifecycle": {
+            "state": "shutdown",
+            "shutdown_date": "2026-10-23",
+            "announced_at": "2026-04-22",
+            "replacement": "gpt-5.6-sol",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT-4 Turbo Preview",
@@ -3127,7 +3393,15 @@
           "output_cost_per_token": 6e-05,
           "supports_function_calling": true,
           "supports_vision": false,
-          "status": "active"
+          "status": "inactive",
+          "lifecycle": {
+            "state": "shutdown",
+            "shutdown_date": "2026-10-23",
+            "announced_at": "2026-04-22",
+            "replacement": "gpt-5.6-sol",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT-4 32k",
@@ -3159,10 +3433,30 @@
           "status": "inactive"
         },
         {
+          "displayName": "GPT-3.5 Turbo (1106)",
+          "submodels": [
+            "aumo/gpt-3.5-turbo-1106"
+          ],
+          "max_input_tokens": 4097,
+          "max_output_tokens": 4096,
+          "input_cost_per_token": 1.5e-06,
+          "output_cost_per_token": 2e-06,
+          "supports_function_calling": true,
+          "supports_vision": false,
+          "status": "inactive",
+          "lifecycle": {
+            "state": "shutdown",
+            "shutdown_date": "2026-09-28",
+            "announced_at": "2025-09-26",
+            "replacement": "gpt-5.6-terra",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
+        },
+        {
           "displayName": "GPT-3.5 Turbo",
           "submodels": [
             "aumo/gpt-3.5-turbo",
-            "aumo/gpt-3.5-turbo-1106",
             "aumo/gpt-3.5-turbo-0125"
           ],
           "max_input_tokens": 4097,
@@ -3171,7 +3465,15 @@
           "output_cost_per_token": 2e-06,
           "supports_function_calling": true,
           "supports_vision": false,
-          "status": "active"
+          "status": "inactive",
+          "lifecycle": {
+            "state": "shutdown",
+            "shutdown_date": "2026-10-23",
+            "announced_at": "2026-04-22",
+            "replacement": "gpt-5.6-terra",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT-3.5 Turbo 16k",
@@ -3268,7 +3570,15 @@
           "cache_read_input_token_cost": 5e-07,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "deprecated",
+            "shutdown_date": "2027-01-14",
+            "announced_at": "2026-10-14",
+            "replacement": "gpt-6-luna",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT 4.1 Mini",
@@ -3283,7 +3593,15 @@
           "cache_read_input_token_cost": 1e-07,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "deprecated",
+            "shutdown_date": "2027-01-14",
+            "announced_at": "2026-10-14",
+            "replacement": "gpt-6-luna",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT 4.1 Nano",
@@ -3312,7 +3630,15 @@
           "cache_read_input_token_cost": 1.25e-07,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "deprecated",
+            "shutdown_date": "2026-12-11",
+            "announced_at": "2026-06-11",
+            "replacement": "gpt-6.2-sol",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT 5 Mini",
@@ -3327,7 +3653,15 @@
           "cache_read_input_token_cost": 2.5e-08,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "deprecated",
+            "shutdown_date": "2026-12-11",
+            "announced_at": "2026-06-11",
+            "replacement": "gpt-6.1-terra",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT 5 Nano",
@@ -3342,7 +3676,15 @@
           "cache_read_input_token_cost": 5e-09,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "deprecated",
+            "shutdown_date": "2026-12-11",
+            "announced_at": "2026-06-11",
+            "replacement": "gpt-6-luna",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT 5.2",
@@ -3399,7 +3741,15 @@
           "cache_read_input_token_cost": 2e-08,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "deprecated",
+            "shutdown_date": "2027-04-01",
+            "announced_at": "2026-10-01",
+            "replacement": "gpt-6-luna",
+            "source_url": "https://developers.openai.com/api/docs/deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "GPT 5.4 Pro",
@@ -3604,7 +3954,29 @@
           "displayName": "Claude Opus 4.1",
           "submodels": [
             "claude-opus-4-1",
-            "claude-opus-4-1-20250805",
+            "claude-opus-4-1-20250805"
+          ],
+          "max_input_tokens": 200000,
+          "max_output_tokens": 32000,
+          "input_cost_per_token": 1.5e-05,
+          "output_cost_per_token": 7.5e-05,
+          "cache_read_input_token_cost": 1.5e-06,
+          "cache_creation_input_token_cost": 1.875e-05,
+          "supports_function_calling": true,
+          "supports_vision": true,
+          "status": "inactive",
+          "lifecycle": {
+            "state": "shutdown",
+            "shutdown_date": "2026-08-05",
+            "announced_at": "2026-06-05",
+            "replacement": "claude-opus-4-8",
+            "source_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+            "checked_at": "2026-12-10"
+          }
+        },
+        {
+          "displayName": "Claude Opus 4",
+          "submodels": [
             "claude-opus-4-20250514"
           ],
           "max_input_tokens": 200000,
@@ -3615,7 +3987,14 @@
           "cache_creation_input_token_cost": 1.875e-05,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "inactive",
+          "lifecycle": {
+            "state": "shutdown",
+            "shutdown_date": "2026-06-15",
+            "announced_at": "2026-04-14",
+            "source_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "Claude Opus 4.5",
@@ -3631,7 +4010,15 @@
           "cache_creation_input_token_cost": 6.25e-06,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "deprecated",
+            "shutdown_date": "2027-01-22",
+            "announced_at": "2026-11-23",
+            "replacement": "claude-opus-5-5",
+            "source_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "Claude Opus 4.6",
@@ -3705,7 +4092,15 @@
           "cache_creation_input_token_cost": 3.75e-06,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "inactive",
+          "lifecycle": {
+            "state": "shutdown",
+            "shutdown_date": "2026-11-30",
+            "announced_at": "2026-09-30",
+            "replacement": "claude-sonnet-5-5",
+            "source_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+            "checked_at": "2026-12-10"
+          }
         },
         {
           "displayName": "Claude Sonnet 4.6",
