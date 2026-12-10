@@ -1,0 +1,70 @@
+{
+  "name": "Verificação diária do catálogo de modelos",
+  "description": "Confere nas páginas oficiais dos provedores quais modelos do catálogo (unia-available-models) foram ou serão desligados e quais modelos novos existem, e propõe as mudanças num pull request. Roda uma vez por dia pelo agendamento.",
+  "definition": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "node_type": "InputNode",
+        "title": "Início",
+        "coordinates": {
+          "x": 0,
+          "y": 0
+        },
+        "config": {
+          "enforce_schema": false,
+          "has_fixed_output": false
+        },
+        "output_schema": {},
+        "output_json_schema": "{}"
+      },
+      {
+        "id": "agente_catalogo",
+        "node_type": "AgentNode",
+        "title": "Agente de catálogo de modelos",
+        "coordinates": {
+          "x": 360,
+          "y": 0
+        },
+        "config": {
+          "assistant_id": "",
+          "content": "Faça a verificação diária do catálogo de modelos, seguindo as suas instruções do começo ao fim: confira os desligamentos e os modelos novos nas páginas oficiais, grave as mudanças com o model_lifecycle.py e, se houver mudança, abra ou atualize o PR com o propose_pr.py. Termine com o relatório curto."
+        },
+        "output_schema": {
+          "content": "string",
+          "result": {},
+          "child_run_id": "string"
+        },
+        "output_json_schema": "{\"content\": \"string\", \"result\": {}, \"child_run_id\": \"string\"}"
+      },
+      {
+        "id": "output_node",
+        "node_type": "OutputNode",
+        "title": "Relatório",
+        "coordinates": {
+          "x": 720,
+          "y": 0
+        },
+        "config": {
+          "output_map": {
+            "relatorio": "agente_catalogo.content"
+          }
+        },
+        "output_schema": {
+          "relatorio": "unknown"
+        },
+        "output_json_schema": "{\"relatorio\": \"unknown\"}"
+      }
+    ],
+    "links": [
+      {
+        "source_id": "input_node",
+        "target_id": "agente_catalogo"
+      },
+      {
+        "source_id": "agente_catalogo",
+        "target_id": "output_node"
+      }
+    ]
+  }
+}

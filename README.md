@@ -33,7 +33,13 @@ python model_lifecycle.py set --file models.json --provider openai \
   --shutdown-date 2026-12-11 --replacement gpt-6.2-sol \
   --source-url https://developers.openai.com/api/docs/deprecations
 python model_lifecycle.py discover --provider openai   # candidatos da LiteLLM fora do catálogo
+python model_lifecycle.py add --file models.json --provider openai --provider-name OpenAI \
+  --display-name "GPT 6.3 Sol" --submodel gpt-6.3-sol  # grupo novo com dados da LiteLLM
 python -m unittest test_model_lifecycle
 ```
+
+### Agente de verificação diária
+
+A pasta [`agente/`](./agente/README.md) tem o workflow da plataforma AUMO que roda essas ferramentas uma vez por dia e propõe as mudanças num PR pelo `propose_pr.py` (sempre do branch `agente/catalogo-modelos`; o PR aberto é atualizado, não duplicado). O README da pasta explica como instalar em prd: token do GitHub, acesso à rede do sandbox, agente e agendamento.
 
 `set` preserva a formatação do arquivo, separa os submodelos pedidos num grupo novo quando o grupo tem outros e marca `status: inactive` quando a data já passou. `check` sai com 1 em erro de schema ou modelo desligado ainda `active`; as datas da LiteLLM (`deprecation_date`) aparecem como "CONFERIR", porque a fonte oficial é a página do provedor.
