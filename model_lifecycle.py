@@ -30,6 +30,8 @@ Uso:
         --shutdown-date 2026-12-11 --replacement gpt-6.2-sol \\
         --source-url https://developers.openai.com/api/docs/deprecations
     python model_lifecycle.py discover [arquivos...] [--provider openai]
+    python model_lifecycle.py add --file models.json --provider anthropic \\
+        --display-name "Claude Opus 6" --submodel claude-opus-6
 
 `check` também compara com o `deprecation_date` do cost map da LiteLLM (sem rede com
 `--litellm-file` ou `--no-litellm`). Saída: 0 sem erro; 1 erro de schema ou modelo
@@ -80,6 +82,7 @@ class ModelSpan:
 
     provider: str
     index: int  # posição dentro de `models` do provedor
+    provider_index: int  # posição do provedor em `providers`
     start: int  # posição do `{`
     end: int  # posição logo depois do `}`
     data: dict = field(default_factory=dict)
@@ -137,6 +140,7 @@ def model_spans(text: str) -> list[ModelSpan]:
                     ModelSpan(
                         provider=provider["base_model_name"],
                         index=count,
+                        provider_index=provider_index,
                         start=start,
                         end=pos + 1,
                         data=provider["models"][count],
@@ -377,7 +381,12 @@ def _catalog_name(key: str, prefixes: set[str]) -> str | None:
     return None if "/" in name else name
 
 
-def discover(files: list[str], litellm: dict, only: set[str]) -> list[dict]:
+_UNSTABLE = re.compile(r"(preview|experimental|-exp\b|-exp-|latest)", re.IGNORECASE)
+
+
+def discover(
+    files: list[str], litellm: dict, only: set[str], include_unstable: bool = False
+) -> list[dict]:
     """Modelos de chat da LiteLLM, com preço e sem data de desligamento, fora do catálogo.
 
     É uma lista de candidatos, não uma decisão: o catálogo só tem o que a AUMO oferece,
@@ -405,6 +414,10 @@ def discover(files: list[str], litellm: dict, only: set[str]) -> list[dict]:
                 continue
             if name.lower() in known.get(base, set()):
                 continue
+            if not include_unstable and _UNSTABLE.search(name):
+                continue
+            if any(c["provider"] == base and c["submodel"] == name for c in candidates):
+                continue
             candidates.append(
                 {
                     "provider": base,
@@ -419,6 +432,75 @@ def discover(files: list[str], litellm: dict, only: set[str]) -> list[dict]:
                 }
             )
     return sorted(candidates, key=lambda c: (c["provider"], c["submodel"]))
+
+
+# --- Cadastro de modelo novo ---------------------------------------------------------
+
+
+_COST_KEYS = (
+    "input_cost_per_token",
+    "output_cost_per_token",
+    "cache_read_input_token_cost",
+    "cache_creation_input_token_cost",
+)
+
+
+def model_from_litellm(display_name: str, submodels: list[str], entry: dict) -> dict:
+    """Grupo novo no formato do catálogo, com limites, preços e capacidades da LiteLLM."""
+    if entry.get("input_cost_per_token") is None or entry.get("output_cost_per_token") is None:
+        raise SystemExit("a LiteLLM não tem preço de entrada e saída para este modelo")
+    max_input = entry.get("max_input_tokens") or entry.get("max_tokens")
+    max_output = entry.get("max_output_tokens") or entry.get("max_tokens")
+    if not max_input or not max_output:
+        raise SystemExit("a LiteLLM não informa max_input_tokens/max_output_tokens")
+    model: dict = {
+        "displayName": display_name,
+        "submodels": submodels,
+        "max_input_tokens": int(max_input),
+        "max_output_tokens": int(max_output),
+    }
+    for key in _COST_KEYS:
+        if entry.get(key) is not None:
+            model[key] = float(entry[key])
+    model["supports_function_calling"] = bool(entry.get("supports_function_calling"))
+    model["supports_vision"] = bool(entry.get("supports_vision"))
+    model["status"] = "active"
+    return model
+
+
+def add_model(path: str, provider: str, model: dict, provider_name: str | None = None) -> str:
+    """Acrescenta `model` no fim dos modelos de `provider`, preservando a formatação.
+
+    Dois provedores podem ter o mesmo `base_model_name` (OpenAI e AUMO Neuron são `openai`):
+    nesse caso `provider_name` (o `name` do provedor no arquivo) escolhe qual.
+    """
+    text = Path(path).read_text(encoding="utf-8")
+    data = json.loads(text)
+    targets = [
+        (index, p)
+        for index, p in enumerate(data["providers"])
+        if p["base_model_name"] == provider and provider_name in {None, p.get("name")}
+    ]
+    if not targets:
+        raise SystemExit(f"{path}: provedor {provider} ({provider_name or 'qualquer nome'}) não existe")
+    if len(targets) > 1:
+        names = ", ".join(str(p.get("name")) for _, p in targets)
+        raise SystemExit(f"{path}: {provider} aparece em mais de um provedor ({names}): use --provider-name")
+    target_index, target = targets[0]
+    existing = {s for m in target["models"] for s in m["submodels"]}
+    repeated = sorted(set(model["submodels"]) & existing)
+    if repeated:
+        raise SystemExit(f"{path}: {provider} já tem {', '.join(repeated)}")
+    spans = [span for span in model_spans(text) if span.provider_index == target_index]
+    if not spans:
+        raise SystemExit(f"{path}: {provider} não tem modelos para servir de referência")
+    last = max(spans, key=lambda span: span.end)
+    indent = _indent_of(text, last.start)
+    rendered = _render(model, indent)
+    text = text[: last.end] + f",\n{indent}{rendered}" + text[last.end :]
+    json.loads(text)
+    Path(path).write_text(text, encoding="utf-8")
+    return f"{provider}: {', '.join(model['submodels'])} cadastrados"
 
 
 # --- CLI -----------------------------------------------------------------------------
@@ -460,6 +542,16 @@ def main(argv: list[str] | None = None) -> int:
     disc.add_argument("files", nargs="*")
     disc.add_argument("--provider", action="append", default=[], help="base_model_name")
     disc.add_argument("--litellm-file")
+    disc.add_argument("--include-unstable", action="store_true", help="inclui preview/exp/latest")
+
+    adder = sub.add_parser("add", help="cadastra modelo novo com dados da LiteLLM")
+    adder.add_argument("--file", required=True)
+    adder.add_argument("--provider", required=True, help="base_model_name")
+    adder.add_argument("--provider-name", help="name do provedor, quando o base_model_name se repete")
+    adder.add_argument("--submodel", action="append", required=True)
+    adder.add_argument("--display-name", required=True)
+    adder.add_argument("--litellm-key", help="chave no cost map (padrão: achada pelo submodelo)")
+    adder.add_argument("--litellm-file")
 
     args = parser.parse_args(argv)
     base_dir = Path(__file__).parent
@@ -486,18 +578,36 @@ def main(argv: list[str] | None = None) -> int:
         print(set_lifecycle(args.file, args.provider, args.submodel, lifecycle, today, args.display_name))
         return 0
 
-    files = args.files or default_files
+    files = getattr(args, "files", None) or default_files
     litellm = None
-    if args.command == "discover" or not args.no_litellm:
+    if args.command in {"discover", "add"} or not args.no_litellm:
         try:
             litellm = load_json(args.litellm_file or LITELLM_PRICING_URL)
         except OSError as exc:
             print(f"erro ao carregar o cost map da LiteLLM: {exc}", file=sys.stderr)
             return 2
 
+    if args.command == "add":
+        if args.provider not in LITELLM_PROVIDERS:
+            print(f"provedor sem mapeamento na LiteLLM: {args.provider}", file=sys.stderr)
+            return 2
+        if args.litellm_key:
+            entry = (litellm or {}).get(args.litellm_key)
+        else:
+            hit = resolve(build_index(litellm or {}), LITELLM_PROVIDERS[args.provider], args.submodel[0])
+            entry = hit[1] if hit else None
+        if not isinstance(entry, dict):
+            print("modelo não encontrado na LiteLLM; use --litellm-key", file=sys.stderr)
+            return 2
+        model = model_from_litellm(args.display_name, args.submodel, entry)
+        print(add_model(args.file, args.provider, model, args.provider_name))
+        return 0
+
     if args.command == "discover":
-        candidates = discover(files, litellm or {}, set(args.provider))
-        print(json.dumps(candidates, indent=2, ensure_ascii=False))
+        candidates = discover(files, litellm or {}, set(args.provider), args.include_unstable)
+        for candidate in candidates:
+            print(json.dumps(candidate, ensure_ascii=False))
+        print(f"{len(candidates)} candidatos", file=sys.stderr)
         return 0
 
     today = _today(args.today)
