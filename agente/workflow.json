@@ -28,7 +28,7 @@
         },
         "config": {
           "assistant_id": "",
-          "content": "Faça a verificação diária do catálogo de modelos, seguindo as suas instruções do começo ao fim: confira os desligamentos e os modelos novos nas páginas oficiais, grave as mudanças com o model_lifecycle.py e, se houver mudança, abra ou atualize o PR com o propose_pr.py. Termine com o relatório curto."
+          "content": "Execute agora a verificação diária do catálogo de modelos, do passo 1 ao 7 das suas instruções, chamando as ferramentas: comece já com sandbox_run_command clonando o repositório. Não descreva o plano nem peça confirmação; ninguém vai responder. Escreva texto só no fim, com o relatório curto (link do PR ou \"sem mudanças hoje\")."
         },
         "output_schema": {
           "content": "string",
