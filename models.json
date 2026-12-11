@@ -4245,7 +4245,15 @@
           "output_cost_per_token": 2.9e-07,
           "supports_function_calling": false,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-11",
+            "note": "Upstream legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "Gemma 3 27B IT",
@@ -4258,7 +4266,15 @@
           "output_cost_per_token": 3.8e-07,
           "supports_function_calling": false,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-11",
+            "note": "Upstream legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "Gemma 3 4B IT",
@@ -4271,7 +4287,15 @@
           "output_cost_per_token": 8e-08,
           "supports_function_calling": false,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-11",
+            "note": "Upstream legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "MiniMax M2",
@@ -4284,7 +4308,15 @@
           "output_cost_per_token": 1.2e-06,
           "supports_function_calling": true,
           "supports_vision": false,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-11",
+            "note": "Upstream legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "MiniMax M2.1",
@@ -4297,7 +4329,15 @@
           "output_cost_per_token": 1.2e-06,
           "supports_function_calling": true,
           "supports_vision": false,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-11",
+            "note": "Upstream legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "MiniMax M2.5",
@@ -4323,7 +4363,15 @@
           "output_cost_per_token": 2e-06,
           "supports_function_calling": true,
           "supports_vision": false,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-11",
+            "note": "Upstream legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "Magistral Small 2509",
@@ -4336,7 +4384,15 @@
           "output_cost_per_token": 1.5e-06,
           "supports_function_calling": false,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-11",
+            "note": "Upstream legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "Ministral 14B 3.0",
@@ -4427,7 +4483,15 @@
           "output_cost_per_token": 2.5e-06,
           "supports_function_calling": true,
           "supports_vision": false,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-11",
+            "note": "Upstream legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "Kimi K2.5",
@@ -4453,7 +4517,15 @@
           "output_cost_per_token": 6e-07,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-11",
+            "note": "Upstream legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "Nemotron Nano 3 30B",
@@ -4479,7 +4551,15 @@
           "output_cost_per_token": 2.3e-07,
           "supports_function_calling": true,
           "supports_vision": false,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-11",
+            "note": "Upstream legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "NVIDIA Nemotron 3 Super 120B A12B",
@@ -4544,7 +4624,15 @@
           "output_cost_per_token": 6e-07,
           "supports_function_calling": true,
           "supports_vision": false,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-11",
+            "note": "Upstream legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "Qwen3 Coder Next",
@@ -4622,7 +4710,15 @@
           "output_cost_per_token": 2.2e-06,
           "supports_function_calling": true,
           "supports_vision": false,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-11",
+            "note": "Upstream legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "GLM 4.7 Flash",
@@ -4635,7 +4731,15 @@
           "output_cost_per_token": 4e-07,
           "supports_function_calling": true,
           "supports_vision": false,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "legacy",
+            "shutdown_date": "2027-03-30",
+            "announced_at": "2026-09-30",
+            "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+            "checked_at": "2026-12-11",
+            "note": "Upstream legacy no Bedrock: clientes novos não conseguem usar, e quem ficar 15 dias sem usar pode perder o acesso antes da data."
+          }
         },
         {
           "displayName": "GLM 5",
