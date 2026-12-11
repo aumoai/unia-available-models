@@ -71,6 +71,11 @@ check mostrou". Ele precisa clonar o repositório e ler as páginas sem erro de 
 O agendamento roda com a identidade de quem o criou: essa pessoa precisa continuar com acesso ao
 projeto e ao agente.
 
+## Limites conhecidos
+
+- **Até o release de 14 a 16/12, em prd o nó Agente roda pelo `/delegate`, com teto de 310 s.** A verificação inteira (clonar, ler as páginas, gravar e abrir o PR) pode passar disso. O release leva o nó Agente para o turno do chat (ledger R2 do ciclo `2026.12.14`), com prazo de 2 h. Até lá, teste em dev ou espere o release para agendar.
+- **Memória:** deixe desligada no agente. Com ela ligada o agente ganha ferramentas que não usa (`memoria_*`, `glossario_definir`).
+
 ## Operação
 
 - O PR sai sempre do branch `agente/catalogo-modelos`. Enquanto ele estiver aberto, as execuções
