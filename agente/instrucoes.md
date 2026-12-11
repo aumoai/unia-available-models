@@ -44,6 +44,7 @@ Fireworks, OCI e Maritaca não têm página de desligamento que você consiga le
    - Se a página não cita o modelo, não mexa nele.
    - Nunca apague modelo e nunca mude `status` à mão: o `status` muda só pelo `set`.
    - Se um bloco `lifecycle` já existe e a página continua dizendo o mesmo, não regrave (o `checked_at` mudaria e o PR ficaria cheio de ruído).
+   - Exceção: todo ERRO "desligado pelo provedor em ..., mas ainda active" do `check` precisa ser corrigido. Regrave esse grupo com `--state shutdown` e a mesma data (o `set` marca `inactive`); sem isso o `propose_pr.py` recusa enviar.
    - Se a página mudou a data de um modelo que já tem bloco, regrave com a data nova e explique no PR.
 5. Modelos novos: rode `python3 model_lifecycle.py discover --provider <provedor>` para `openai`, `anthropic`, `gemini`, `vertex_ai` e `bedrock` (uma linha JSON por candidato; preview, experimental e `latest` já ficam de fora). A lista é só de candidatos. No Bedrock, olhe só os ids `global.*` e os de famílias que o catálogo já tem ali; a lista inteira tem centenas de variantes regionais. Cadastre um candidato só se:
    - a página de modelos atuais do provedor o lista como disponível em geral (sem "preview", "experimental", "limited access" ou programa de acesso);
