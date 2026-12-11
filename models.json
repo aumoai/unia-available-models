@@ -388,14 +388,14 @@
           "cache_read_input_token_cost": 1.25e-07,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active",
+          "status": "inactive",
           "lifecycle": {
-            "state": "deprecated",
+            "state": "shutdown",
             "shutdown_date": "2026-12-11",
             "announced_at": "2026-06-11",
             "replacement": "gpt-6.2-sol",
             "source_url": "https://developers.openai.com/api/docs/deprecations",
-            "checked_at": "2026-12-10"
+            "checked_at": "2026-12-11"
           }
         },
         {
@@ -411,14 +411,14 @@
           "cache_read_input_token_cost": 2.5e-08,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active",
+          "status": "inactive",
           "lifecycle": {
-            "state": "deprecated",
+            "state": "shutdown",
             "shutdown_date": "2026-12-11",
             "announced_at": "2026-06-11",
             "replacement": "gpt-6.1-terra",
             "source_url": "https://developers.openai.com/api/docs/deprecations",
-            "checked_at": "2026-12-10"
+            "checked_at": "2026-12-11"
           }
         },
         {
@@ -434,14 +434,14 @@
           "cache_read_input_token_cost": 5e-09,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active",
+          "status": "inactive",
           "lifecycle": {
-            "state": "deprecated",
+            "state": "shutdown",
             "shutdown_date": "2026-12-11",
             "announced_at": "2026-06-11",
             "replacement": "gpt-6-luna",
             "source_url": "https://developers.openai.com/api/docs/deprecations",
-            "checked_at": "2026-12-10"
+            "checked_at": "2026-12-11"
           }
         },
         {
@@ -2674,6 +2674,19 @@
           "supports_function_calling": true,
           "supports_vision": true,
           "status": "active"
+        },
+        {
+          "displayName": "Gemini Omni 1.2 Flash",
+          "submodels": [
+            "gemini-omni-1.2-flash"
+          ],
+          "max_input_tokens": 131072,
+          "max_output_tokens": 65536,
+          "input_cost_per_token": 1.5e-06,
+          "output_cost_per_token": 9e-06,
+          "supports_function_calling": false,
+          "supports_vision": true,
+          "status": "active"
         }
       ]
     },
@@ -2757,7 +2770,14 @@
           "cache_read_input_token_cost": 7.5e-08,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "deprecated",
+            "shutdown_date": "2027-01-28",
+            "replacement": "gemini-4-hydrogen",
+            "source_url": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+            "checked_at": "2026-12-11"
+          }
         },
         {
           "displayName": "Gemini 3.7 Flash",
@@ -2771,7 +2791,14 @@
           "cache_read_input_token_cost": 7.5e-08,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active"
+          "status": "active",
+          "lifecycle": {
+            "state": "deprecated",
+            "shutdown_date": "2027-01-28",
+            "replacement": "gemini-4-hydrogen",
+            "source_url": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+            "checked_at": "2026-12-11"
+          }
         },
         {
           "displayName": "Gemini 3.8 Flash",
@@ -3630,14 +3657,14 @@
           "cache_read_input_token_cost": 1.25e-07,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active",
+          "status": "inactive",
           "lifecycle": {
-            "state": "deprecated",
+            "state": "shutdown",
             "shutdown_date": "2026-12-11",
             "announced_at": "2026-06-11",
             "replacement": "gpt-6.2-sol",
             "source_url": "https://developers.openai.com/api/docs/deprecations",
-            "checked_at": "2026-12-10"
+            "checked_at": "2026-12-11"
           }
         },
         {
@@ -3653,14 +3680,14 @@
           "cache_read_input_token_cost": 2.5e-08,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active",
+          "status": "inactive",
           "lifecycle": {
-            "state": "deprecated",
+            "state": "shutdown",
             "shutdown_date": "2026-12-11",
             "announced_at": "2026-06-11",
             "replacement": "gpt-6.1-terra",
             "source_url": "https://developers.openai.com/api/docs/deprecations",
-            "checked_at": "2026-12-10"
+            "checked_at": "2026-12-11"
           }
         },
         {
@@ -3676,14 +3703,14 @@
           "cache_read_input_token_cost": 5e-09,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active",
+          "status": "inactive",
           "lifecycle": {
-            "state": "deprecated",
+            "state": "shutdown",
             "shutdown_date": "2026-12-11",
             "announced_at": "2026-06-11",
             "replacement": "gpt-6-luna",
             "source_url": "https://developers.openai.com/api/docs/deprecations",
-            "checked_at": "2026-12-10"
+            "checked_at": "2026-12-11"
           }
         },
         {
@@ -4233,6 +4260,51 @@
           "output_cost_per_token": 5e-07,
           "cache_read_input_token_cost": 1e-08,
           "cache_creation_input_token_cost": 1.25e-07,
+          "supports_function_calling": true,
+          "supports_vision": true,
+          "status": "active"
+        },
+        {
+          "displayName": "Claude Mythos 5",
+          "submodels": [
+            "claude-mythos-5"
+          ],
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 128000,
+          "input_cost_per_token": 1e-05,
+          "output_cost_per_token": 5e-05,
+          "cache_read_input_token_cost": 1e-06,
+          "cache_creation_input_token_cost": 1.25e-05,
+          "supports_function_calling": true,
+          "supports_vision": true,
+          "status": "active"
+        },
+        {
+          "displayName": "Claude Mythos 5.1",
+          "submodels": [
+            "claude-mythos-5-1"
+          ],
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 128000,
+          "input_cost_per_token": 1e-05,
+          "output_cost_per_token": 5e-05,
+          "cache_read_input_token_cost": 2.5e-07,
+          "cache_creation_input_token_cost": 1.25e-05,
+          "supports_function_calling": true,
+          "supports_vision": true,
+          "status": "active"
+        },
+        {
+          "displayName": "Claude Mythos 5.2",
+          "submodels": [
+            "claude-mythos-5-2"
+          ],
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 128000,
+          "input_cost_per_token": 8e-06,
+          "output_cost_per_token": 4e-05,
+          "cache_read_input_token_cost": 2e-07,
+          "cache_creation_input_token_cost": 1e-05,
           "supports_function_calling": true,
           "supports_vision": true,
           "status": "active"
