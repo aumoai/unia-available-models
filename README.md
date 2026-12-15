@@ -4,6 +4,23 @@ Repository with current models supported by UNIA.
 If any model is added to any JSON, be sure to run the script present in [langfuse_model_sync](./langfuse_model_sync/main.py).
 
 If the model is custom (which means is not present on LiteLLM cost map), it's needed to add support for it in [langfuse_model_sync](./langfuse_model_sync/main.py).
+## Modelos de geração de imagem (`image_models`)
+
+Modelos de imagem ficam numa lista à parte de cada provedor, `image_models`, ao lado de
+`models` (mesmo formato de item: `displayName`, `submodels`, `status`, custos opcionais). A
+lista `models` é só de modelos de conversa.
+
+A separação existe porque o `aumo-saas-core` legado lê este mesmo arquivo: ele exige
+`max_input_tokens`/`max_output_tokens` e os dois custos em todo item de `models`, e trataria um
+modelo de imagem como modelo de chat. Ele não lê `image_models`. A plataforma nova (o sync do
+catálogo do `platform-core`) lê as duas listas e grava os de `image_models` com o tipo
+`image_generation`: eles não aparecem nas listas de modelos do chat e dos agentes, só em
+Geração de imagem (organização, projeto e agente).
+
+O `submodel` é o nome que o LiteLLM usa em `image_generation` (`gpt-image-2`,
+`imagen-4.0-generate-001`, `amazon.nova-canvas-v1:0`); o preço por imagem vem do cost map do
+LiteLLM, e `input_cost_per_token`/`output_cost_per_token` só entram quando ele os tem.
+
 ## Ciclo de vida dos modelos (`lifecycle`)
 
 Cada modelo (grupo de `submodels`) pode ter um bloco `lifecycle` com a data em que o provedor da entrada o desliga. Sem o bloco, o modelo é ativo e sem data anunciada.
