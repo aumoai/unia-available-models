@@ -27,11 +27,13 @@ Modelos de vídeo seguem a mesma regra, numa terceira lista do provedor, `video_
 formato de item). O sync do `platform-core` grava esses com o tipo `video_generation`: eles só
 aparecem no seletor de modelo de vídeo da Geração de mídia (organização, workspace e agente).
 
-O `submodel` é o nome que o LiteLLM usa em `video_generation` (`veo-3.1-generate-001`,
-`veo-3.0-generate-001`, `veo-2.0-generate-001` e as versões `fast` no Vertex AI). Não há Sora: a
+O `submodel` é o nome que o LiteLLM usa em `video_generation` (`veo-3.1-generate-001` e
+`veo-3.1-fast-generate-001` no Vertex AI). O Veo 2 e o Veo 3.0 (`veo-2.0-generate-001`,
+`veo-3.0-generate-001`, `veo-3.0-fast-generate-001`) foram desligados pelo Google em 30/06/2026 e
+ficam no catálogo como `shutdown`: chamados, o Vertex responde 404. Não há Sora: a
 OpenAI desligou a Videos API e o `sora-2` em 24/09/2026. O preço é por segundo de vídeo e vem do cost map do LiteLLM
-(`output_cost_per_second` ou `output_cost_per_video_per_second`). O Veo no Vertex precisa de
-região (`vertex_location` como `us-central1`); com `global` a geração falha.
+(`output_cost_per_second` ou `output_cost_per_video_per_second`). O Veo no Vertex só existe em
+região: com a credencial em `global` (ou sem região), o model-gateway gera o vídeo em `us-central1`.
 
 ## Ciclo de vida dos modelos (`lifecycle`)
 
