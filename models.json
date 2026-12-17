@@ -3188,6 +3188,43 @@
           "output_cost_per_token": 2.5e-06,
           "status": "active"
         }
+      ],
+      "video_models": [
+        {
+          "displayName": "Veo 3.1",
+          "submodels": [
+            "veo-3.1-generate-001"
+          ],
+          "status": "active"
+        },
+        {
+          "displayName": "Veo 3.1 Fast",
+          "submodels": [
+            "veo-3.1-fast-generate-001"
+          ],
+          "status": "active"
+        },
+        {
+          "displayName": "Veo 3",
+          "submodels": [
+            "veo-3.0-generate-001"
+          ],
+          "status": "active"
+        },
+        {
+          "displayName": "Veo 3 Fast",
+          "submodels": [
+            "veo-3.0-fast-generate-001"
+          ],
+          "status": "active"
+        },
+        {
+          "displayName": "Veo 2",
+          "submodels": [
+            "veo-2.0-generate-001"
+          ],
+          "status": "active"
+        }
       ]
     },
     {

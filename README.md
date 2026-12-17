@@ -21,6 +21,18 @@ O `submodel` é o nome que o LiteLLM usa em `image_generation` (`gpt-image-2`,
 `imagen-4.0-generate-001`, `amazon.nova-canvas-v1:0`); o preço por imagem vem do cost map do
 LiteLLM, e `input_cost_per_token`/`output_cost_per_token` só entram quando ele os tem.
 
+## Modelos de geração de vídeo (`video_models`)
+
+Modelos de vídeo seguem a mesma regra, numa terceira lista do provedor, `video_models` (mesmo
+formato de item). O sync do `platform-core` grava esses com o tipo `video_generation`: eles só
+aparecem no seletor de modelo de vídeo da Geração de mídia (organização, workspace e agente).
+
+O `submodel` é o nome que o LiteLLM usa em `video_generation` (`veo-3.1-generate-001`,
+`veo-3.0-generate-001`, `veo-2.0-generate-001` e as versões `fast` no Vertex AI). Não há Sora: a
+OpenAI desligou a Videos API e o `sora-2` em 24/09/2026. O preço é por segundo de vídeo e vem do cost map do LiteLLM
+(`output_cost_per_second` ou `output_cost_per_video_per_second`). O Veo no Vertex precisa de
+região (`vertex_location` como `us-central1`); com `global` a geração falha.
+
 ## Ciclo de vida dos modelos (`lifecycle`)
 
 Cada modelo (grupo de `submodels`) pode ter um bloco `lifecycle` com a data em que o provedor da entrada o desliga. Sem o bloco, o modelo é ativo e sem data anunciada.
