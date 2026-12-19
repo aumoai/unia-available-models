@@ -2762,14 +2762,13 @@
           "cache_read_input_token_cost": 1e-07,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active",
+          "status": "inactive",
           "lifecycle": {
-            "state": "deprecated",
+            "state": "shutdown",
             "shutdown_date": "2026-12-15",
-            "replacement": "gemini-4-carbon",
+            "redirects_to": "gemini-4-carbon",
             "source_url": "https://aistudio.google.com/docs/deprecations",
-            "checked_at": "2026-12-10",
-            "note": "A partir de 15/12/2026 as chamadas vão para o gemini-4-carbon, com o preço dele."
+            "checked_at": "2026-12-19"
           }
         },
         {
@@ -2810,6 +2809,20 @@
           "input_cost_per_token": 1.5e-06,
           "output_cost_per_token": 9e-06,
           "supports_function_calling": false,
+          "supports_vision": true,
+          "status": "active"
+        },
+        {
+          "displayName": "Gemini Helium",
+          "submodels": [
+            "gemini-helium"
+          ],
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576,
+          "input_cost_per_token": 1.5e-06,
+          "output_cost_per_token": 7.5e-06,
+          "cache_read_input_token_cost": 7.5e-08,
+          "supports_function_calling": true,
           "supports_vision": true,
           "status": "active"
         }
@@ -3162,6 +3175,20 @@
           "supports_function_calling": true,
           "supports_vision": true,
           "status": "inactive"
+        },
+        {
+          "displayName": "Gemini Helium",
+          "submodels": [
+            "gemini-helium"
+          ],
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576,
+          "input_cost_per_token": 1.5e-06,
+          "output_cost_per_token": 7.5e-06,
+          "cache_read_input_token_cost": 7.5e-08,
+          "supports_function_calling": true,
+          "supports_vision": true,
+          "status": "active"
         }
       ],
       "image_models": [
