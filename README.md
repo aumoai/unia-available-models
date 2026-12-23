@@ -4,28 +4,53 @@ Repository with current models supported by UNIA.
 If any model is added to any JSON, be sure to run the script present in [langfuse_model_sync](./langfuse_model_sync/main.py).
 
 If the model is custom (which means is not present on LiteLLM cost map), it's needed to add support for it in [langfuse_model_sync](./langfuse_model_sync/main.py).
-## Modelos de geração de imagem (`image_models`)
+## Tipo do modelo (`mode`)
 
-Modelos de imagem ficam numa lista à parte de cada provedor, `image_models`, ao lado de
-`models` (mesmo formato de item: `displayName`, `submodels`, `status`, custos opcionais). A
-lista `models` é só de modelos de conversa.
+Todos os modelos de um provedor ficam na mesma lista, `models`. O campo `mode` diz o que o modelo
+gera:
 
-A separação existe porque o `aumo-saas-core` legado lê este mesmo arquivo: ele exige
-`max_input_tokens`/`max_output_tokens` e os dois custos em todo item de `models`, e trataria um
-modelo de imagem como modelo de chat. Ele não lê `image_models`. A plataforma nova (o sync do
-catálogo do `platform-core`) lê as duas listas e grava os de `image_models` com o tipo
-`image_generation`: eles não aparecem nas listas de modelos do chat e dos agentes, só em
-Geração de imagem (organização, projeto e agente).
+| `mode` | O que é |
+| --- | --- |
+| ausente ou `chat` | Modelo de conversa |
+| `image_generation` | Geração de imagem |
+| `video_generation` | Geração de vídeo |
+
+```json
+{
+  "displayName": "Imagen 4",
+  "mode": "image_generation",
+  "submodels": ["imagen-4.0-generate-001"],
+  "max_input_tokens": null,
+  "max_output_tokens": null,
+  "input_cost_per_token": 0.0,
+  "output_cost_per_token": 0.0,
+  "supports_function_calling": false,
+  "supports_vision": false,
+  "status": "active"
+}
+```
+
+O sync do catálogo do `platform-core` grava o `mode`. Os modelos de imagem e de vídeo aparecem com
+esse rótulo em Modelos do workspace, onde são adicionados pelo botão "+ Modelos" como os outros, e
+só são usados pela Geração de mídia dos agentes. Eles não aparecem nas listas de modelos do chat,
+dos agentes e dos workflows.
+
+Escreva sempre os limites (`null`) e os dois custos (`0.0` quando não há preço por token), mesmo num
+modelo de mídia: o `aumo-saas-core` legado lê este arquivo e exige esses campos em todo item de
+`models`. O preço de verdade é por imagem ou por segundo de vídeo e vem do cost map do LiteLLM.
+
+**Ordem de publicação.** Uma versão do `platform-core` que não conhece o `mode` trata todo item de
+`models` como modelo de conversa. Só publique um `models.json` com modelos de mídia em `models`
+quando todos os ambientes que leem esse arquivo (dev, stg e prd) já tiverem a versão que conhece o
+`mode`. O formato anterior, com as listas `image_models` e `video_models` à parte, continua aceito
+pela versão nova.
+
+### Imagem
 
 O `submodel` é o nome que o LiteLLM usa em `image_generation` (`gpt-image-2`,
-`imagen-4.0-generate-001`, `amazon.nova-canvas-v1:0`); o preço por imagem vem do cost map do
-LiteLLM, e `input_cost_per_token`/`output_cost_per_token` só entram quando ele os tem.
+`imagen-4.0-generate-001`, `amazon.nova-canvas-v1:0`).
 
-## Modelos de geração de vídeo (`video_models`)
-
-Modelos de vídeo seguem a mesma regra, numa terceira lista do provedor, `video_models` (mesmo
-formato de item). O sync do `platform-core` grava esses com o tipo `video_generation`: eles só
-aparecem no seletor de modelo de vídeo da Geração de mídia (organização, workspace e agente).
+### Vídeo
 
 O `submodel` é o nome que o LiteLLM usa em `video_generation` (`veo-3.1-generate-001` e
 `veo-3.1-fast-generate-001` no Vertex AI). O Veo 2 e o Veo 3.0 (`veo-2.0-generate-001`,
