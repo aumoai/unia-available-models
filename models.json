@@ -698,35 +698,49 @@
           "supports_function_calling": true,
           "supports_vision": true,
           "status": "active"
-        }
-      ],
-      "image_models": [
+        },
         {
           "displayName": "GPT Image 2",
+          "mode": "image_generation",
           "submodels": [
             "gpt-image-2",
             "gpt-image-2-2026-04-21"
           ],
+          "max_input_tokens": null,
+          "max_output_tokens": null,
           "input_cost_per_token": 5e-06,
           "output_cost_per_token": 1e-05,
+          "supports_function_calling": false,
+          "supports_vision": false,
           "status": "active"
         },
         {
           "displayName": "GPT Image 1.5",
+          "mode": "image_generation",
           "submodels": [
             "gpt-image-1.5",
             "gpt-image-1.5-2025-12-16"
           ],
+          "max_input_tokens": null,
+          "max_output_tokens": null,
           "input_cost_per_token": 5e-06,
           "output_cost_per_token": 1e-05,
+          "supports_function_calling": false,
+          "supports_vision": false,
           "status": "active"
         },
         {
           "displayName": "GPT Image 1 Mini",
+          "mode": "image_generation",
           "submodels": [
             "gpt-image-1-mini"
           ],
+          "max_input_tokens": null,
+          "max_output_tokens": null,
           "input_cost_per_token": 2e-06,
+          "output_cost_per_token": 0.0,
+          "supports_function_calling": false,
+          "supports_vision": false,
           "status": "active"
         }
       ]
@@ -1894,14 +1908,19 @@
           "supports_function_calling": true,
           "supports_vision": true,
           "status": "active"
-        }
-      ],
-      "image_models": [
+        },
         {
           "displayName": "Amazon Nova Canvas",
+          "mode": "image_generation",
           "submodels": [
             "amazon.nova-canvas-v1:0"
           ],
+          "max_input_tokens": null,
+          "max_output_tokens": null,
+          "input_cost_per_token": 0.0,
+          "output_cost_per_token": 0.0,
+          "supports_function_calling": false,
+          "supports_vision": false,
           "status": "active"
         }
       ]
@@ -2812,30 +2831,47 @@
           "supports_function_calling": false,
           "supports_vision": true,
           "status": "active"
-        }
-      ],
-      "image_models": [
+        },
         {
           "displayName": "Imagen 4",
+          "mode": "image_generation",
           "submodels": [
             "imagen-4.0-generate-001"
           ],
+          "max_input_tokens": null,
+          "max_output_tokens": null,
+          "input_cost_per_token": 0.0,
+          "output_cost_per_token": 0.0,
+          "supports_function_calling": false,
+          "supports_vision": false,
           "status": "active"
         },
         {
           "displayName": "Imagen 4 Fast",
+          "mode": "image_generation",
           "submodels": [
             "imagen-4.0-fast-generate-001"
           ],
+          "max_input_tokens": null,
+          "max_output_tokens": null,
+          "input_cost_per_token": 0.0,
+          "output_cost_per_token": 0.0,
+          "supports_function_calling": false,
+          "supports_vision": false,
           "status": "active"
         },
         {
           "displayName": "Gemini 2.5 Flash Image",
+          "mode": "image_generation",
           "submodels": [
             "gemini-2.5-flash-image"
           ],
+          "max_input_tokens": null,
+          "max_output_tokens": null,
           "input_cost_per_token": 3e-07,
           "output_cost_per_token": 2.5e-06,
+          "supports_function_calling": false,
+          "supports_vision": false,
           "status": "active"
         }
       ]
@@ -3162,53 +3198,89 @@
           "supports_function_calling": true,
           "supports_vision": true,
           "status": "inactive"
-        }
-      ],
-      "image_models": [
+        },
         {
           "displayName": "Imagen 4",
+          "mode": "image_generation",
           "submodels": [
             "imagen-4.0-generate-001"
           ],
+          "max_input_tokens": null,
+          "max_output_tokens": null,
+          "input_cost_per_token": 0.0,
+          "output_cost_per_token": 0.0,
+          "supports_function_calling": false,
+          "supports_vision": false,
           "status": "active"
         },
         {
           "displayName": "Imagen 4 Fast",
+          "mode": "image_generation",
           "submodels": [
             "imagen-4.0-fast-generate-001"
           ],
+          "max_input_tokens": null,
+          "max_output_tokens": null,
+          "input_cost_per_token": 0.0,
+          "output_cost_per_token": 0.0,
+          "supports_function_calling": false,
+          "supports_vision": false,
           "status": "active"
         },
         {
           "displayName": "Gemini 2.5 Flash Image",
+          "mode": "image_generation",
           "submodels": [
             "gemini-2.5-flash-image"
           ],
+          "max_input_tokens": null,
+          "max_output_tokens": null,
           "input_cost_per_token": 3e-07,
           "output_cost_per_token": 2.5e-06,
+          "supports_function_calling": false,
+          "supports_vision": false,
           "status": "active"
-        }
-      ],
-      "video_models": [
+        },
         {
           "displayName": "Veo 3.1",
+          "mode": "video_generation",
           "submodels": [
             "veo-3.1-generate-001"
           ],
+          "max_input_tokens": null,
+          "max_output_tokens": null,
+          "input_cost_per_token": 0.0,
+          "output_cost_per_token": 0.0,
+          "supports_function_calling": false,
+          "supports_vision": false,
           "status": "active"
         },
         {
           "displayName": "Veo 3.1 Fast",
+          "mode": "video_generation",
           "submodels": [
             "veo-3.1-fast-generate-001"
           ],
+          "max_input_tokens": null,
+          "max_output_tokens": null,
+          "input_cost_per_token": 0.0,
+          "output_cost_per_token": 0.0,
+          "supports_function_calling": false,
+          "supports_vision": false,
           "status": "active"
         },
         {
           "displayName": "Veo 3",
+          "mode": "video_generation",
           "submodels": [
             "veo-3.0-generate-001"
           ],
+          "max_input_tokens": null,
+          "max_output_tokens": null,
+          "input_cost_per_token": 0.0,
+          "output_cost_per_token": 0.0,
+          "supports_function_calling": false,
+          "supports_vision": false,
           "status": "inactive",
           "lifecycle": {
             "state": "shutdown",
@@ -3220,9 +3292,16 @@
         },
         {
           "displayName": "Veo 3 Fast",
+          "mode": "video_generation",
           "submodels": [
             "veo-3.0-fast-generate-001"
           ],
+          "max_input_tokens": null,
+          "max_output_tokens": null,
+          "input_cost_per_token": 0.0,
+          "output_cost_per_token": 0.0,
+          "supports_function_calling": false,
+          "supports_vision": false,
           "status": "inactive",
           "lifecycle": {
             "state": "shutdown",
@@ -3234,9 +3313,16 @@
         },
         {
           "displayName": "Veo 2",
+          "mode": "video_generation",
           "submodels": [
             "veo-2.0-generate-001"
           ],
+          "max_input_tokens": null,
+          "max_output_tokens": null,
+          "input_cost_per_token": 0.0,
+          "output_cost_per_token": 0.0,
+          "supports_function_calling": false,
+          "supports_vision": false,
           "status": "inactive",
           "lifecycle": {
             "state": "shutdown",

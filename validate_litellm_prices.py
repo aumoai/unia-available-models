@@ -153,6 +153,10 @@ def validate_file(
             continue
         litellm_providers = LITELLM_PROVIDERS.get(base)
         for model in provider["models"]:
+            # Imagem e video sao cobrados por imagem ou por segundo, direto pelo LiteLLM: o
+            # custo por token do catalogo e so informativo e nao tem o que comparar.
+            if model.get("mode", "chat") != "chat":
+                continue
             if not include_inactive and model.get("status") != "active":
                 continue
             for submodel in model["submodels"]:

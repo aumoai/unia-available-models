@@ -184,7 +184,8 @@ def find_unia_submodels(data):
         base_model = provider["base_model_name"]
 
         for model in provider["models"]:
-            if model.get("status") == "active":
+            # O Langfuse precifica por token; imagem e video sao cobrados por unidade.
+            if model.get("status") == "active" and model.get("mode", "chat") == "chat":
                 for submodel in model["submodels"]:
                     submodel = submodel.lower()
                     if submodel not in results:
