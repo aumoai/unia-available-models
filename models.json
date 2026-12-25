@@ -698,6 +698,21 @@
           "supports_function_calling": true,
           "supports_vision": true,
           "status": "active"
+        },
+        {
+          "displayName": "GPT-6.3 Astra",
+          "submodels": [
+            "gpt-6.3-astra"
+          ],
+          "max_input_tokens": 922000,
+          "max_output_tokens": 128000,
+          "input_cost_per_token": 8e-06,
+          "output_cost_per_token": 4e-05,
+          "cache_read_input_token_cost": 4e-07,
+          "cache_creation_input_token_cost": 1e-05,
+          "supports_function_calling": true,
+          "supports_vision": true,
+          "status": "active"
         }
       ],
       "image_models": [
@@ -2762,14 +2777,15 @@
           "cache_read_input_token_cost": 1e-07,
           "supports_function_calling": true,
           "supports_vision": true,
-          "status": "active",
+          "status": "inactive",
           "lifecycle": {
-            "state": "deprecated",
+            "state": "redirected",
             "shutdown_date": "2026-12-15",
             "replacement": "gemini-4-carbon",
+            "redirects_to": "gemini-4-carbon",
             "source_url": "https://aistudio.google.com/docs/deprecations",
-            "checked_at": "2026-12-10",
-            "note": "A partir de 15/12/2026 as chamadas vão para o gemini-4-carbon, com o preço dele."
+            "checked_at": "2026-12-25",
+            "note": "Chamadas são redirecionadas ao Gemini 4 Carbon, com o preço dele."
           }
         },
         {
@@ -2810,6 +2826,20 @@
           "input_cost_per_token": 1.5e-06,
           "output_cost_per_token": 9e-06,
           "supports_function_calling": false,
+          "supports_vision": true,
+          "status": "active"
+        },
+        {
+          "displayName": "Gemini Helium",
+          "submodels": [
+            "gemini-helium"
+          ],
+          "max_input_tokens": 1048576,
+          "max_output_tokens": 1048576,
+          "input_cost_per_token": 1.5e-06,
+          "output_cost_per_token": 7.5e-06,
+          "cache_read_input_token_cost": 7.5e-08,
+          "supports_function_calling": true,
           "supports_vision": true,
           "status": "active"
         }
@@ -5495,6 +5525,36 @@
           "output_cost_per_token": 5e-07,
           "cache_read_input_token_cost": 1e-08,
           "cache_creation_input_token_cost": 1.25e-07,
+          "supports_function_calling": true,
+          "supports_vision": true,
+          "status": "active"
+        },
+        {
+          "displayName": "Claude Opus 5.6",
+          "submodels": [
+            "claude-opus-5-6"
+          ],
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 128000,
+          "input_cost_per_token": 4e-06,
+          "output_cost_per_token": 2e-05,
+          "cache_read_input_token_cost": 2e-07,
+          "cache_creation_input_token_cost": 5e-06,
+          "supports_function_calling": true,
+          "supports_vision": true,
+          "status": "active"
+        },
+        {
+          "displayName": "Claude Sonnet 5.6",
+          "submodels": [
+            "claude-sonnet-5-6"
+          ],
+          "max_input_tokens": 1000000,
+          "max_output_tokens": 128000,
+          "input_cost_per_token": 2e-06,
+          "output_cost_per_token": 1e-05,
+          "cache_read_input_token_cost": 1e-07,
+          "cache_creation_input_token_cost": 2.5e-06,
           "supports_function_calling": true,
           "supports_vision": true,
           "status": "active"
